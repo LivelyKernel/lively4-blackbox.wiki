@@ -15,8 +15,10 @@ function f(input) {
 Example:
 ```javascript
 function f(input) {
-  if(input.x1 && input.x2) {
-    output.y1 = 'blub';
+  if(input.x1) {
+    output.y1 = input.x2;
+  } else {
+    output.y1 = input.x3;
   }
   return output;
 }
